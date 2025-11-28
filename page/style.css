@@ -1,0 +1,632 @@
+html, body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+    color: black;
+}
+/* Переменные для удобства */
+:root {
+    --primary-color: #1a2a51; /* Темно-синий, для спокойствия и элегантности */
+    --secondary-color: #ff4d6d; /* Яркий розово-красный, для энергии и хайпа */
+    --accent-color: #f7a23c;   /* Оранжевый, для акцентов и тепла */
+    --text-color: #333;        /* Основной текст */
+    --bg-light: #fdfefe;       /* Светлый фон */
+    --bg-dark: #2c3e50;        /* Темный фон для контраста */
+}
+
+/* Общие стили для body */
+
+#background-container {
+	width: 100%;
+    height: 100%;
+    background-image: url(../pic/fon1.jpg);
+	background-repeat: no-repeat;
+	background-position: center center;
+	background-attachment: scroll;
+	-webkit-background-size: cover;
+	-moz-background-size: cover;
+	-o-background-size: cover;
+	background-size: cover;  
+    position: relative;
+	overflow: hidden;
+}
+#offer{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 90%;
+    max-width: 800px;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: White;
+    font-size: 45px;
+    line-height: 1.2;
+    z-index: 1;
+    padding: 10px;
+}
+#background-container .nav-list {
+  list-style: none; /* Убираем маркеры списка */
+  padding: 0;
+  margin: 0;
+  display: flex; /* Делает элементы списка в ряд */
+  justify-content: center; /* Центрирует элементы навигации */
+  position: relative; /* Чтобы z-index работал, если что */
+  z-index: 10; /* Убедимся, что навигация выше всего */
+  padding-top: 20px;
+  width: 100%;
+  justify-content: space-evenly;
+}
+#background-container .nav-list li {
+  margin: 0 15px; 
+  white-space: nowrap;
+}
+
+#background-container .nav-list li a {
+  color: white; /* Цвет текста ссылок */
+  text-decoration: none; /* Убираем подчеркивание */
+  font-size: 2.0rem; /* Размер шрифта для ссылок */
+  padding: 5px 10px;
+  transition: color 0.3s ease; /* Плавный переход цвета при наведении */
+}
+
+#background-container .nav-list li a:hover {
+  color: lightgray; /* Цвет при наведении */
+  text-decoration: underline; 
+}
+
+#background-container2 .nav-list {
+  width: 100%;
+    height: 40%;
+    background-image: url(../pic/fon1.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: scroll;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;  
+    position: relative;
+    overflow: hidden;
+}
+#background-container2 .nav-list {
+  list-style: none; /* Убираем маркеры списка */
+  padding: 0;
+  margin: 0;
+  display: flex; /* Делает элементы списка в ряд */
+  justify-content: center; /* Центрирует элементы навигации */
+  position: relative; /* Чтобы z-index работал, если что */
+  z-index: 10; /* Убедимся, что навигация выше всего */
+  padding-top: 20px; /* Отступ сверху для навигации */
+}
+#background-container2 .nav-list li {
+  margin: 0 15px; /* Отступы между пунктами меню */
+}
+
+#background-container2 .nav-list li a {
+  color: white; /* Цвет текста ссылок */
+  text-decoration: none; /* Убираем подчеркивание */
+  font-size: 2.0rem; /* Размер шрифта для ссылок */
+  padding: 5px 10px;
+  transition: color 0.3s ease; /* Плавный переход цвета при наведении */
+}
+
+#background-container2 .nav-list li a:hover {
+  color: lightgray; /* Цвет при наведении */
+  text-decoration: underline; 
+}
+
+
+.zag1{  
+  color: black;
+  font-size: 30px;
+  display: inline-block;
+  position: relative;
+  padding-bottom: 20px;
+  left: 650px;
+}
+
+.zag1::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  width: 670px;
+  height: 2px;
+  background-color: gray;
+  left: -300;
+  right: 0;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.zag2{
+	position: absolute;
+	top: 685px;
+	left: 250px;
+	text-align: center;
+	color: darkblue;
+}
+.main{
+	box-shadow: 0px 0px 3px 1px lightgray;
+    position: absolute;
+	left: 150px;
+	right: 150px;
+	top: 650px;
+	text-align: left;
+	z-index: 3;
+	font-size: 17px;
+}
+
+
+table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    td {
+        vertical-align: top;
+        padding: 10px; 
+        width: 33.33%; 
+    }
+
+    .card-item {
+        display: flex;
+        flex-direction: column; 
+        align-items: center;
+        height: 100%;
+        box-sizing: border-box;
+    }
+
+    .card-item img {
+        width: 100%; 
+        height: 250px;
+        object-fit: cover;
+        display: block; 
+        margin-bottom: 10px; 
+    }
+
+    .card-content {
+        text-align: left; 
+        flex-grow: 1;
+    }
+
+    .card-content b { 
+        font-weight: bold;
+        display: inline-block;
+        margin-top: 10px;
+    }
+
+.faq-list {
+    list-style: none;
+    padding: 0;
+}
+.faq-item {
+    margin-bottom: 30px;
+    border-left: 3px solid #007bff;
+    padding-left: 15px;
+}
+.faq-question {
+    font-weight: bold;
+    color: #007bff;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+.faq-answer {
+    color: #555;
+}
+ strong {
+    color: #333; 
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: #ffffff;
+    padding: 40px 50px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.container:hover {
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+
+
+/* Секции описания */
+.description-section {
+    margin-bottom: 50px;
+    padding-bottom: 25px;
+    border-bottom: 1px dashed rgba(0, 0, 0, 0.1);
+}
+
+/* Шрифты для заголовков */
+h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+    color: #2c3e50;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+
+h2.section-title {
+    font-size: 2em;
+    position: relative;
+    padding-bottom: 10px;
+    margin-top: 40px;
+}
+
+h2.section-title::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 0;
+    width: 80px;
+    height: 3px;
+    background-color: #5b9bd5;
+}
+
+h3 {
+    font-size: 1.5em;
+    color: #4a6c8b;
+    text-align: left; /* Заголовки внутри блоков*/
+    margin-bottom: 15px;
+}
+
+h4 {
+    font-size: 1.2em;
+    color: #4a6c8b;
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+/* Стили для блоков услуг */
+.service-block {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    padding: 30px;
+    margin-bottom: 40px;
+}
+
+.service-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Отступы между элементами внутри блока */
+}
+
+.service-content p {
+    margin: 0 0 10px 0;
+    text-align: justify;
+}
+
+.description-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2em;
+    color: var(--primary-color);
+    margin-top: 0;
+    margin-bottom: 25px;
+    text-align: center;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--secondary-color);
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+/* Стили для параграфов */
+p {
+    margin-bottom: 1.2em;
+    font-size: 1.05em;
+    color: #444;
+}
+
+/* Стили для списков */
+.nav-list2 {
+    list-style: none; /* Убираем стандартные маркеры */
+    padding: 0;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.nav-list2 li {
+    background-color: #f7f9fb;
+    border-left: 4px solid var(--accent-color);
+    margin-bottom: 15px;
+    padding: 15px 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nav-list2 li:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.nav-list2 li strong {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+/* Интро и заключение */
+.intro p, .conclusion p {
+    text-align: center;
+    font-size: 1.15em;
+    max-width: 700px;
+    margin: 0 auto 1.5em auto;
+    color: #555;
+}
+
+.nav-list2 .cta {
+    font-size: 1.3em;
+    font-weight: 600;
+    color: var(--primary-color);
+    padding: 20px 0;
+    border-top: 2px solid var(--accent-color);
+    border-bottom: 2px solid var(--accent-color);
+    margin-top: 40px;
+}
+
+.nav-list2 .cta span {
+    color: var(--secondary-color);
+    font-weight: 700;
+    text-transform: uppercase;
+    animation: pulse 1.5s infinite;
+}
+
+/* Стили для секций Flexa и Hype, чтобы они немного отличались */
+.flexa-section .section-title {
+    color: var(--primary-color); /* Темно-синий для спокойствия */
+}
+
+.flexa-section .section-title::after {
+    background-color: var(--primary-color);
+}
+
+.hype-section .section-title {
+    color: var(--secondary-color); /* Ярко-розовый для хайпа */
+}
+
+.hype-section .section-title::after {
+    background-color: var(--secondary-color);
+}
+
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+    .container {
+        margin: 20px auto;
+        padding: 30px 25px;
+    }
+    .main-title {
+        font-size: 2.5em;
+    }
+    .main-title span {
+        font-size: 1em;
+    }
+    .section-title {
+        font-size: 1.7em;
+    }
+    p, ul li {
+        font-size: 0.95em;
+    }
+    .cta {
+        font-size: 1.1em;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-title {
+        font-size: 2em;
+    }
+    .main-title span {
+        font-size: 0.9em;
+    }
+    .section-title {
+        font-size: 1.5em;
+    }
+    .container {
+        padding: 20px 15px;
+    }
+    ul li {
+        padding: 10px 15px;
+    }
+}
+
+/* Информационные карточки (предупреждения, включено, акценты) */
+.info-card {
+    background-color: #f9f9f9;
+    border-left: 5px solid;
+    padding: 15px 20px;
+    border-radius: 5px;
+    font-size: 0.95em;
+}
+
+.info-card.warning {
+    border-color: #e74c3c; /* Красный для предупреждений */
+    background-color: #fcecec;
+}
+
+.info-card.included {
+    border-color: #27ae60; /* Зеленый для включенного */
+    background-color: #e9f7ef;
+}
+
+.info-card.highlight {
+    border-color: #f39c12; /* Оранжевый для акцентов */
+    background-color: #fff8eb;
+    font-weight: 500;
+}
+
+.info-card p {
+    margin: 0;
+    text-align: left;
+}
+
+/* Списки цен */
+.price-list ul {
+    list-style: none; 
+    padding: 0;
+    margin: 10px 0;
+}
+
+.price-list ul li {
+    background-color: #ecf0f1;
+    margin-bottom: 8px;
+    padding: 10px 15px;
+    border-radius: 4px;
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+}
+
+.price-list p.note {
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 10px;
+    text-align: left;
+}
+
+/* Стили для отдельных экскурсий */
+.excursion-item {
+    background-color: #fefefe;
+    border: 1px solid #e1e8ed;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.excursion-item:last-child {
+    margin-bottom: 0;
+}
+.foto {
+    width: 70%; 
+    height: auto; 
+    position: relative;
+    display: block;
+    max-width: 100%; 
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); 
+    margin-bottom: 30px; 
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.activity-subtitle {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.8em;
+    color: var(--primary-color);
+    margin-top: 40px;
+    margin-bottom: 25px;
+    text-align: center;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.activity-subtitle::after {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 2px;
+    background-color: var(--accent-color);
+    margin: 10px auto 0;
+    border-radius: 1px;
+}
+
+/* Стилизация для режимов "Флекса" и "Хайпа" в подзаголовках */
+.flexa-mode {
+    color: var(--primary-color); /* Темно-синий */
+    font-weight: 700;
+}
+
+.hype-mode {
+    color: var(--secondary-color); /* Ярко-красный */
+    font-weight: 700;
+}
+
+/* Стили для блоков активностей */
+.activity-block {
+    background-color: #f7f9fb;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.flexa-activities {
+    border-left: 5px solid var(--primary-color);
+}
+
+.hype-activities {
+    border-left: 5px solid var(--secondary-color);
+}
+
+/* Стили для списков внутри активностей, чтобы они отличались от основного текста */
+.activity-block ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.activity-block ul li {
+    background-color: #ffffff;
+    border-left: 3px solid var(--accent-color); /* Менее выраженная полоса */
+    margin-bottom: 12px;
+    padding: 12px 18px;
+    border-radius: 6px;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.03);
+    font-size: 1em;
+    line-height: 1.5;
+}
+
+.activity-block ul li:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.activity-block ul li strong {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+/* Переопределяем цвета для жирного текста в блоках */
+.hype-activities ul li strong {
+    color: var(--secondary-color);
+}
+
+/* Адаптивность для подзаголовков */
+@media (max-width: 768px) {
+    .activity-subtitle {
+        font-size: 1.5em;
+    }
+    .activity-block {
+        padding: 20px;
+    }
+}
+@media (max-width: 480px) {
+    .activity-subtitle {
+        font-size: 1.3em;
+    }
+}
